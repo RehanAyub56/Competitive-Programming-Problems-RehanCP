@@ -251,6 +251,7 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 | [0692-top-k-frequent-words](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0692-top-k-frequent-words) |
 | [0721-accounts-merge](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0721-accounts-merge) |
 | [1021-remove-outermost-parentheses](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1021-remove-outermost-parentheses) |
+| [1143-longest-common-subsequence](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1143-longest-common-subsequence) |
 | [1446-consecutive-characters](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1446-consecutive-characters) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -285,6 +286,7 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 | [0338-counting-bits](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0338-counting-bits) |
 | [0377-combination-sum-iv](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0377-combination-sum-iv) |
 | [0647-palindromic-substrings](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0647-palindromic-substrings) |
+| [1143-longest-common-subsequence](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1143-longest-common-subsequence) |
 | [1155-number-of-dice-rolls-with-target-sum](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1155-number-of-dice-rolls-with-target-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 ## Sorting
@@ -780,4 +782,8 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 | [1390-four-divisors](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1390-four-divisors) |
 | [1492-the-kth-factor-of-n](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1492-the-kth-factor-of-n) |
 | [1952-three-divisors](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1952-three-divisors) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
