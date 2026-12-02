@@ -87,6 +87,7 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 | [0053-maximum-subarray](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0055-jump-game) |
+| [0059-spiral-matrix-ii](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0073-set-matrix-zeroes) |
@@ -407,6 +408,7 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 | [0036-valid-sudoku](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0073-set-matrix-zeroes) |
@@ -636,6 +638,7 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0059-spiral-matrix-ii) |
 | [0412-fizz-buzz](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0412-fizz-buzz) |
 | [0537-complex-number-multiplication](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0537-complex-number-multiplication) |
 | [0735-asteroid-collision](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0735-asteroid-collision) |
