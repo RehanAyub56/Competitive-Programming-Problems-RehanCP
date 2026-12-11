@@ -122,6 +122,7 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 | [0322-coin-change](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0347-top-k-frequent-elements) |
 | [0377-combination-sum-iv](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0377-combination-sum-iv) |
+| [0416-partition-equal-subset-sum](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0417-pacific-atlantic-water-flow) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0463-island-perimeter](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0463-island-perimeter) |
@@ -287,6 +288,7 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 | [0322-coin-change](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0338-counting-bits) |
 | [0377-combination-sum-iv](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0377-combination-sum-iv) |
+| [0416-partition-equal-subset-sum](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0416-partition-equal-subset-sum) |
 | [0647-palindromic-substrings](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0647-palindromic-substrings) |
 | [1143-longest-common-subsequence](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1143-longest-common-subsequence) |
 | [1155-number-of-dice-rolls-with-target-sum](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1155-number-of-dice-rolls-with-target-sum) |
@@ -768,6 +770,7 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0416-partition-equal-subset-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -791,4 +794,8 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1143-longest-common-subsequence) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
