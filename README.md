@@ -135,6 +135,7 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 | [0695-max-area-of-island](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0721-accounts-merge) |
 | [0735-asteroid-collision](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0735-asteroid-collision) |
+| [0845-longest-mountain-in-array](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0845-longest-mountain-in-array) |
 | [0860-lemonade-change](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0860-lemonade-change) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0881-boats-to-save-people](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0881-boats-to-save-people) |
@@ -223,6 +224,7 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 | [0567-permutation-in-string](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0647-palindromic-substrings) |
 | [0658-find-k-closest-elements](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0658-find-k-closest-elements) |
+| [0845-longest-mountain-in-array](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0845-longest-mountain-in-array) |
 | [0881-boats-to-save-people](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0881-boats-to-save-people) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -291,6 +293,7 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 | [0377-combination-sum-iv](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0377-combination-sum-iv) |
 | [0416-partition-equal-subset-sum](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0416-partition-equal-subset-sum) |
 | [0647-palindromic-substrings](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0647-palindromic-substrings) |
+| [0845-longest-mountain-in-array](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0845-longest-mountain-in-array) |
 | [1143-longest-common-subsequence](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1143-longest-common-subsequence) |
 | [1155-number-of-dice-rolls-with-target-sum](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1155-number-of-dice-rolls-with-target-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -717,6 +720,7 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0204-count-primes) |
+| [0845-longest-mountain-in-array](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0845-longest-mountain-in-array) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1952-three-divisors](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1952-three-divisors) |
 | [3483-unique-3-digit-even-numbers](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/3483-unique-3-digit-even-numbers) |
