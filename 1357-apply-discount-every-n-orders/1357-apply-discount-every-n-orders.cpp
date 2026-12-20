@@ -1,7 +1,7 @@
 class Cashier {
 public:
     int d;
-    map<int,int>mp;
+    unordered_map<int,int>mp;
     int customer;
     int k;
     Cashier(int n, int discount, vector<int>& products, vector<int>& prices) {  
