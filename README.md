@@ -145,6 +145,7 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 | [0912-sort-an-array](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0912-sort-an-array) |
 | [0994-rotting-oranges](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0997-find-the-town-judge) |
+| [1357-apply-discount-every-n-orders](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1357-apply-discount-every-n-orders) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1390-four-divisors](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1390-four-divisors) |
 | [1441-build-an-array-with-stack-operations](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1441-build-an-array-with-stack-operations) |
@@ -400,6 +401,7 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 | [0692-top-k-frequent-words](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0692-top-k-frequent-words) |
 | [0721-accounts-merge](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0721-accounts-merge) |
 | [0997-find-the-town-judge](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0997-find-the-town-judge) |
+| [1357-apply-discount-every-n-orders](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1357-apply-discount-every-n-orders) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1781-sum-of-beauty-of-all-substrings) |
@@ -506,6 +508,7 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 | [0622-design-circular-queue](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0641-design-circular-deque) |
 | [0707-design-linked-list](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0707-design-linked-list) |
+| [1357-apply-discount-every-n-orders](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1357-apply-discount-every-n-orders) |
 ## Tree
 |  |
 | ------- |
