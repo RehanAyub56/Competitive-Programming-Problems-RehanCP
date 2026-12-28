@@ -2,13 +2,21 @@ class Solution {
 public:
     vector<int> smallerNumbersThanCurrent(vector<int>& nums) {
         vector<int>ans;
+        int n=*max_element(nums.begin(),nums.end());
+        vector<int>pref(n+1,0),post(n+1,0);
         for(int i=0;i<nums.size();i++){
-            int x=0;
-            for(int j=0;j<nums.size();j++){
-                if(nums[i]>nums[j])x++;
-            }
-            ans.push_back(x);
+            pref[nums[i]]++;
+            post[nums[i]]++;
         }
+
+        for(int i=1;i<post.size();i++){
+            post[i]+=post[i-1];
+        }
+
+        for(int i=0;i<nums.size();i++){
+            ans.push_back(post[nums[i]]-pref[nums[i]]);
+        }
+
         return ans;
     }
 };
