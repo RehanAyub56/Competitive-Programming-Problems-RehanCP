@@ -44,6 +44,7 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 | [0412-fizz-buzz](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0412-fizz-buzz) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0537-complex-number-multiplication](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0537-complex-number-multiplication) |
+| [1266-minimum-time-visiting-all-points](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1266-minimum-time-visiting-all-points) |
 | [1390-four-divisors](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1390-four-divisors) |
 | [1492-the-kth-factor-of-n](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1492-the-kth-factor-of-n) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -145,6 +146,7 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 | [0912-sort-an-array](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0912-sort-an-array) |
 | [0994-rotting-oranges](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0997-find-the-town-judge) |
+| [1266-minimum-time-visiting-all-points](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1266-minimum-time-visiting-all-points) |
 | [1357-apply-discount-every-n-orders](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1357-apply-discount-every-n-orders) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1390-four-divisors](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1390-four-divisors) |
@@ -816,4 +818,8 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0416-partition-equal-subset-sum) |
+## Geometry
+|  |
+| ------- |
+| [1266-minimum-time-visiting-all-points](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1266-minimum-time-visiting-all-points) |
 <!---LeetCode Topics End-->
