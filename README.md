@@ -130,6 +130,7 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0463-island-perimeter](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0463-island-perimeter) |
+| [0494-target-sum](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0494-target-sum) |
 | [0622-design-circular-queue](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0641-design-circular-deque) |
 | [0643-maximum-average-subarray-i](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0643-maximum-average-subarray-i) |
@@ -301,6 +302,7 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 | [0338-counting-bits](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0338-counting-bits) |
 | [0377-combination-sum-iv](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0377-combination-sum-iv) |
 | [0416-partition-equal-subset-sum](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0494-target-sum) |
 | [0647-palindromic-substrings](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0647-palindromic-substrings) |
 | [0845-longest-mountain-in-array](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0845-longest-mountain-in-array) |
 | [1143-longest-common-subsequence](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1143-longest-common-subsequence) |
@@ -628,6 +630,7 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 | [0040-combination-sum-ii](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0040-combination-sum-ii) |
 | [0079-word-search](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0079-word-search) |
 | [0212-word-search-ii](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0212-word-search-ii) |
+| [0494-target-sum](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0494-target-sum) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Bit Manipulation
 |  |
@@ -791,6 +794,7 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 | ------- |
 | [0322-coin-change](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0494-target-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -818,6 +822,7 @@ LeetCode Profile Link   : https://leetcode.com/u/Rehan_Ayub_CP/ <br><br>
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/RehanAyub56/Competitive-Programming-Problems-RehanCP/tree/master/0494-target-sum) |
 ## Geometry
 |  |
 | ------- |
